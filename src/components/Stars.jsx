@@ -45,7 +45,7 @@ const css = `
 export default function Stars() {
   const { stars, dust, orbs } = useMemo(() => {
     const r = rng(7);
-    const stars = Array.from({ length: 30 }, () => ({
+    const stars = Array.from({ length: 15 }, () => ({
       left: r() * 100,
       top: r() * 100,
       size: 9 + r() * 17,
