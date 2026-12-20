@@ -21,9 +21,7 @@ export default function Navbar() {
 
   return (
     <>
-      <div className="bg-sand px-4 py-2 text-center text-[11px] tracking-wide text-muted">
-        Architecture and spatial design. Now accepting commissions for 2027.
-      </div>
+     
 
       <header
         className={`sticky top-0 z-50 transition-all duration-500 ${
